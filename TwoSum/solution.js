@@ -10,7 +10,7 @@ var twoSum = function(nums, target) {
 console.log(twoSum([2,7,7,2], 4))
 
 
-// Raisonemment :
+// Raisonnement :
 // - On itère l'array "nums"
 // - On vérifie si nums[i] + nums[i] + 1 == target dans une boucle interne
 // - Si oui :
